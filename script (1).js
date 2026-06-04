@@ -1,6 +1,5 @@
 const ctx = document.getElementById('suhuChart').getContext('2d');
 
-// Efek gradien warna hijau di bawah garis
 const gradient = ctx.createLinearGradient(0, 0, 0, 300);
 gradient.addColorStop(0, 'rgba(22, 163, 74, 0.25)'); 
 gradient.addColorStop(1, 'rgba(22, 163, 74, 0.0)');  
@@ -24,7 +23,7 @@ new Chart(ctx, {
   },
   options: {
     responsive: true,
-    maintainAspectRatio: false, // Membebaskan grafik dari rasio gepeng bawaan
+    maintainAspectRatio: false, 
     layout: {
       padding: {
         left: 15,
